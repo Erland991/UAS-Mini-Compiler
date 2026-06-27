@@ -1,0 +1,14 @@
+gawe fibonacci(n):
+    a = 0
+    b = 1
+    counter = 0
+    
+    nalika counter < n:
+        tampil(a)
+        temp = a
+        a = b
+        b = temp + b
+        counter = counter + 1
+
+tampil("Fibonacci Sequence (first 8 numbers):")
+fibonacci(8)

@@ -1,0 +1,24 @@
+gawe check_score(score):
+    yen score >= 85:
+        tampil("Grade: A - Excellent!")
+    liyane:
+        yen score >= 75:
+            tampil("Grade: B - Good")
+        liyane:
+            yen score >= 65:
+                tampil("Grade: C - Fair")
+            liyane:
+                yen score >= 55:
+                    tampil("Grade: D - Pass")
+                liyane:
+                    tampil("Grade: E - Fail")
+
+tampil("=== Score Checker ===")
+tampil("Score 92:")
+check_score(92)
+
+tampil("Score 78:")
+check_score(78)
+
+tampil("Score 60:")
+check_score(60)

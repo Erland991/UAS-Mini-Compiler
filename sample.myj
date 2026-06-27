@@ -1,0 +1,12 @@
+gawe salam():
+    tampil("Sugeng rawuh saka Yogyakarta")
+
+gawe utama():
+    tampil("Mlebet jeneng:")
+    jeneng = inpute()
+    yen panjenengan_len(jeneng) > 0:
+        salam()
+    liyane:
+        tampil("Ora ono jeneng")
+
+utama()
